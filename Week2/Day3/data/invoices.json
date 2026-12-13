@@ -1,0 +1,44 @@
+[
+    {
+        "invoice_id": "INV-101",
+        "vendor_name": "s_ABC Ltd",
+        "amount": "85000",
+        "status": "PENDING"
+    },
+    {
+        "invoice_id": "INV-102",
+        "vendor_name": "XYZ Corp",
+        "amount": "-142500",
+        "status": "PENDING"
+    },
+    {
+        "invoice_id": "INV-103",
+        "vendor_name": "Delta Ltd",
+        "amount": "",
+        "status": "PAID"
+    },
+    {
+        "invoice_id": "INV-104",
+        "vendor_name": "s_Nova Inc",
+        "amount": "550000",
+        "status": "PENDING"
+    },
+    {
+        "invoice_id": "Inv-105",
+        "vendor_name": "Mac",
+        "amount": "65000",
+        "status": "Pending"
+    },
+    {
+        "invoice_id": "Inv-105",
+        "vendor_name": "Mac",
+        "amount": "65000",
+        "status": "Pending"
+    },
+    {
+        "invoice_id": "Inv-105",
+        "vendor_name": "Xbox",
+        "amount": "85000",
+        "status": "paid"
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "invoice_id": "INV-101",
+        "vendor_name": "ABC Corp",
+        "amount": "75000",
+        "status": "PAID",
+        "address": {
+            "street": "123 Main St",
+            "city": "Chicago",
+            "state": "IL",
+            "zip": "60601"
+        }
+    },
+    {
+        "invoice_id": "INV-102",
+        "vendor_name": "XYZ Corp",
+        "amount": "142500",
+        "status": "PENDING",
+        "address": {
+            "street": "456 Oak Ave",
+            "city": "Los Angeles",
+            "state": "CA",
+            "zip": "90210"
+        }
+    },
+    {
+        "invoice_id": "INV-103",
+        "vendor_name": "PQR Technologies",
+        "amount": "95000",
+        "status": "PENDING",
+        "address": {
+            "street": "789 Park Ave",
+            "city": "Dallas",
+            "state": "TX",
+            "zip": "75201"
+        }
+    }
+]
